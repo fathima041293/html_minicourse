@@ -1,0 +1,54 @@
+
+/* General page styling */
+body {
+    background-color: #f2f2f2;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Main heading */
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 32px;
+}
+
+/* Subheading */
+h2 {
+    color: darkgreen;
+    font-size: 24px;
+}
+
+/* Paragraph */
+p {
+    color: #333333;
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* List styling */
+ul {
+    background-color: white;
+    padding: 20px 40px;
+}
+
+/* Link styling */
+a {
+    color: red;
+    text-decoration: none;
+}
+
+/* Button styling */
+button {
+    background-color: blue;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: darkblue;
+}
